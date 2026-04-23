@@ -1,0 +1,1005 @@
+2026-04-23 21:34:27,945 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 21:34:55,704 [SPARK] Closing down clientserver connection
+2026-04-23 21:38:45,833 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 21:38:50,860 [SPARK] Closing down clientserver connection
+2026-04-23 21:48:10,022 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 21:48:34,372 [SPARK] Callback Server Starting
+2026-04-23 21:48:34,374 [SPARK] Socket listening on ('127.0.0.1', 65298)
+2026-04-23 21:48:36,574 [SPARK] Streaming query started. Waiting for data…
+2026-04-23 21:48:37,998 [SPARK] Closing down clientserver connection
+2026-04-23 21:53:04,858 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 21:54:32,068 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:00:36,532 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:00:50,267 [SPARK] Callback Server Starting
+2026-04-23 22:00:50,268 [SPARK] Socket listening on ('127.0.0.1', 59672)
+2026-04-23 22:00:51,491 [SPARK] Streaming query started. Waiting for data…
+2026-04-23 22:00:51,993 [SPARK] Closing down clientserver connection
+2026-04-23 22:05:38,037 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:05:59,719 [SPARK] Callback Server Starting
+2026-04-23 22:05:59,721 [SPARK] Socket listening on ('127.0.0.1', 51692)
+2026-04-23 22:06:01,866 [SPARK] Streaming query started. Waiting for data…
+2026-04-23 22:06:03,356 [SPARK] Closing down clientserver connection
+2026-04-23 22:07:38,486 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:07:52,362 [SPARK] Callback Server Starting
+2026-04-23 22:07:52,362 [SPARK] Socket listening on ('127.0.0.1', 55746)
+2026-04-23 22:07:53,666 [SPARK] Streaming query started. Waiting for data…
+2026-04-23 22:07:54,193 [SPARK] Closing down clientserver connection
+2026-04-23 22:20:54,929 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:22:33,790 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:24:10,243 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:24:25,258 [SPARK] Callback Server Starting
+2026-04-23 22:24:25,258 [SPARK] Socket listening on ('127.0.0.1', 51061)
+2026-04-23 22:24:26,003 [SPARK] Streaming query started. Waiting for data…
+2026-04-23 22:24:29,374 [SPARK] Python Server ready to receive messages
+2026-04-23 22:24:29,375 [SPARK] Received command c on object id p0
+2026-04-23 22:24:31,803 [SPARK] === Batch 0 ===
+2026-04-23 22:24:35,302 [SPARK] Batch 0 written to output/processed_data.csv (1 rows)
+2026-04-23 22:24:36,844 [SPARK] Received command c on object id p0
+2026-04-23 22:24:37,557 [SPARK] === Batch 1 ===
+2026-04-23 22:24:38,999 [SPARK] Batch 1 written to output/processed_data.csv (4 rows)
+2026-04-23 22:24:40,968 [SPARK] Received command c on object id p0
+2026-04-23 22:24:41,097 [SPARK] === Batch 2 ===
+2026-04-23 22:24:42,446 [SPARK] Batch 2 written to output/processed_data.csv (2 rows)
+2026-04-23 22:24:51,149 [SPARK] Received command c on object id p0
+2026-04-23 22:24:51,318 [SPARK] === Batch 3 ===
+2026-04-23 22:24:52,686 [SPARK] Batch 3 written to output/processed_data.csv (5 rows)
+2026-04-23 22:25:00,633 [SPARK] Received command c on object id p0
+2026-04-23 22:25:00,760 [SPARK] === Batch 4 ===
+2026-04-23 22:25:02,148 [SPARK] Batch 4 written to output/processed_data.csv (5 rows)
+2026-04-23 22:25:10,967 [SPARK] Received command c on object id p0
+2026-04-23 22:25:11,677 [SPARK] === Batch 5 ===
+2026-04-23 22:25:13,064 [SPARK] Batch 5 written to output/processed_data.csv (5 rows)
+2026-04-23 22:25:20,851 [SPARK] Received command c on object id p0
+2026-04-23 22:25:21,403 [SPARK] === Batch 6 ===
+2026-04-23 22:25:22,719 [SPARK] Batch 6 written to output/processed_data.csv (5 rows)
+2026-04-23 22:25:30,673 [SPARK] Received command c on object id p0
+2026-04-23 22:25:30,755 [SPARK] === Batch 7 ===
+2026-04-23 22:25:32,066 [SPARK] Batch 7 written to output/processed_data.csv (5 rows)
+2026-04-23 22:25:41,054 [SPARK] Received command c on object id p0
+2026-04-23 22:25:42,100 [SPARK] === Batch 8 ===
+2026-04-23 22:25:44,905 [SPARK] Batch 8 written to output/processed_data.csv (5 rows)
+2026-04-23 22:25:51,048 [SPARK] Received command c on object id p0
+2026-04-23 22:25:51,674 [SPARK] === Batch 9 ===
+2026-04-23 22:25:54,059 [SPARK] Batch 9 written to output/processed_data.csv (5 rows)
+2026-04-23 22:26:00,760 [SPARK] Received command c on object id p0
+2026-04-23 22:26:01,801 [SPARK] === Batch 10 ===
+2026-04-23 22:26:04,167 [SPARK] Batch 10 written to output/processed_data.csv (5 rows)
+2026-04-23 22:26:10,941 [SPARK] Received command c on object id p0
+2026-04-23 22:26:11,597 [SPARK] === Batch 11 ===
+2026-04-23 22:26:12,931 [SPARK] Batch 11 written to output/processed_data.csv (5 rows)
+2026-04-23 22:26:20,679 [SPARK] Received command c on object id p0
+2026-04-23 22:26:20,770 [SPARK] === Batch 12 ===
+2026-04-23 22:26:22,159 [SPARK] Batch 12 written to output/processed_data.csv (5 rows)
+2026-04-23 22:26:30,832 [SPARK] Received command c on object id p0
+2026-04-23 22:26:30,967 [SPARK] === Batch 13 ===
+2026-04-23 22:26:32,306 [SPARK] Batch 13 written to output/processed_data.csv (5 rows)
+2026-04-23 22:26:40,702 [SPARK] Received command c on object id p0
+2026-04-23 22:26:41,397 [SPARK] === Batch 14 ===
+2026-04-23 22:26:42,718 [SPARK] Batch 14 written to output/processed_data.csv (5 rows)
+2026-04-23 22:26:50,753 [SPARK] Received command c on object id p0
+2026-04-23 22:26:51,439 [SPARK] === Batch 15 ===
+2026-04-23 22:26:52,758 [SPARK] Batch 15 written to output/processed_data.csv (5 rows)
+2026-04-23 22:27:00,736 [SPARK] Received command c on object id p0
+2026-04-23 22:27:01,435 [SPARK] === Batch 16 ===
+2026-04-23 22:27:02,748 [SPARK] Batch 16 written to output/processed_data.csv (5 rows)
+2026-04-23 22:27:10,609 [SPARK] Received command c on object id p0
+2026-04-23 22:27:11,287 [SPARK] === Batch 17 ===
+2026-04-23 22:27:12,595 [SPARK] Batch 17 written to output/processed_data.csv (5 rows)
+2026-04-23 22:27:20,734 [SPARK] Received command c on object id p0
+2026-04-23 22:27:21,449 [SPARK] === Batch 18 ===
+2026-04-23 22:27:22,789 [SPARK] Batch 18 written to output/processed_data.csv (5 rows)
+2026-04-23 22:27:30,640 [SPARK] Received command c on object id p0
+2026-04-23 22:27:30,721 [SPARK] === Batch 19 ===
+2026-04-23 22:27:31,932 [SPARK] Batch 19 written to output/processed_data.csv (5 rows)
+2026-04-23 22:27:40,796 [SPARK] Received command c on object id p0
+2026-04-23 22:27:41,504 [SPARK] === Batch 20 ===
+2026-04-23 22:27:42,791 [SPARK] Batch 20 written to output/processed_data.csv (5 rows)
+2026-04-23 22:27:50,651 [SPARK] Received command c on object id p0
+2026-04-23 22:27:51,275 [SPARK] === Batch 21 ===
+2026-04-23 22:27:52,560 [SPARK] Batch 21 written to output/processed_data.csv (5 rows)
+2026-04-23 22:28:00,873 [SPARK] Received command c on object id p0
+2026-04-23 22:28:01,485 [SPARK] === Batch 22 ===
+2026-04-23 22:28:02,753 [SPARK] Batch 22 written to output/processed_data.csv (5 rows)
+2026-04-23 22:28:10,905 [SPARK] Received command c on object id p0
+2026-04-23 22:28:11,597 [SPARK] === Batch 23 ===
+2026-04-23 22:28:12,916 [SPARK] Batch 23 written to output/processed_data.csv (5 rows)
+2026-04-23 22:28:20,650 [SPARK] Received command c on object id p0
+2026-04-23 22:28:21,301 [SPARK] === Batch 24 ===
+2026-04-23 22:28:22,542 [SPARK] Batch 24 written to output/processed_data.csv (5 rows)
+2026-04-23 22:28:30,795 [SPARK] Received command c on object id p0
+2026-04-23 22:28:31,436 [SPARK] === Batch 25 ===
+2026-04-23 22:28:32,794 [SPARK] Batch 25 written to output/processed_data.csv (5 rows)
+2026-04-23 22:28:40,695 [SPARK] Received command c on object id p0
+2026-04-23 22:28:41,378 [SPARK] === Batch 26 ===
+2026-04-23 22:28:42,629 [SPARK] Batch 26 written to output/processed_data.csv (5 rows)
+2026-04-23 22:28:50,890 [SPARK] Received command c on object id p0
+2026-04-23 22:28:51,520 [SPARK] === Batch 27 ===
+2026-04-23 22:28:52,847 [SPARK] Batch 27 written to output/processed_data.csv (5 rows)
+2026-04-23 22:29:00,906 [SPARK] Received command c on object id p0
+2026-04-23 22:29:01,595 [SPARK] === Batch 28 ===
+2026-04-23 22:29:02,883 [SPARK] Batch 28 written to output/processed_data.csv (5 rows)
+2026-04-23 22:29:10,786 [SPARK] Received command c on object id p0
+2026-04-23 22:29:11,374 [SPARK] === Batch 29 ===
+2026-04-23 22:29:12,658 [SPARK] Batch 29 written to output/processed_data.csv (5 rows)
+2026-04-23 22:29:20,738 [SPARK] Received command c on object id p0
+2026-04-23 22:29:21,389 [SPARK] === Batch 30 ===
+2026-04-23 22:29:22,734 [SPARK] Batch 30 written to output/processed_data.csv (5 rows)
+2026-04-23 22:29:30,806 [SPARK] Received command c on object id p0
+2026-04-23 22:29:31,459 [SPARK] === Batch 31 ===
+2026-04-23 22:29:32,817 [SPARK] Batch 31 written to output/processed_data.csv (5 rows)
+2026-04-23 22:29:40,681 [SPARK] Received command c on object id p0
+2026-04-23 22:29:41,273 [SPARK] === Batch 32 ===
+2026-04-23 22:29:42,606 [SPARK] Batch 32 written to output/processed_data.csv (4 rows)
+2026-04-23 22:29:50,617 [SPARK] Received command c on object id p0
+2026-04-23 22:29:51,220 [SPARK] === Batch 33 ===
+2026-04-23 22:29:52,544 [SPARK] Batch 33 written to output/processed_data.csv (5 rows)
+2026-04-23 22:30:00,923 [SPARK] Received command c on object id p0
+2026-04-23 22:30:01,075 [SPARK] === Batch 34 ===
+2026-04-23 22:30:02,399 [SPARK] Batch 34 written to output/processed_data.csv (5 rows)
+2026-04-23 22:30:10,693 [SPARK] Received command c on object id p0
+2026-04-23 22:30:11,306 [SPARK] === Batch 35 ===
+2026-04-23 22:30:12,528 [SPARK] Batch 35 written to output/processed_data.csv (5 rows)
+2026-04-23 22:30:20,809 [SPARK] Received command c on object id p0
+2026-04-23 22:30:20,885 [SPARK] === Batch 36 ===
+2026-04-23 22:30:22,180 [SPARK] Batch 36 written to output/processed_data.csv (5 rows)
+2026-04-23 22:30:30,581 [SPARK] Received command c on object id p0
+2026-04-23 22:30:31,165 [SPARK] === Batch 37 ===
+2026-04-23 22:30:32,502 [SPARK] Batch 37 written to output/processed_data.csv (5 rows)
+2026-04-23 22:30:40,837 [SPARK] Received command c on object id p0
+2026-04-23 22:30:41,498 [SPARK] === Batch 38 ===
+2026-04-23 22:30:42,813 [SPARK] Batch 38 written to output/processed_data.csv (5 rows)
+2026-04-23 22:30:50,699 [SPARK] Received command c on object id p0
+2026-04-23 22:30:51,294 [SPARK] === Batch 39 ===
+2026-04-23 22:30:52,601 [SPARK] Batch 39 written to output/processed_data.csv (5 rows)
+2026-04-23 22:31:00,785 [SPARK] Received command c on object id p0
+2026-04-23 22:31:01,400 [SPARK] === Batch 40 ===
+2026-04-23 22:31:02,732 [SPARK] Batch 40 written to output/processed_data.csv (5 rows)
+2026-04-23 22:31:10,661 [SPARK] Received command c on object id p0
+2026-04-23 22:31:11,297 [SPARK] === Batch 41 ===
+2026-04-23 22:31:12,566 [SPARK] Batch 41 written to output/processed_data.csv (5 rows)
+2026-04-23 22:31:19,306 [SPARK] Error while receiving.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-04-23 22:31:19,316 [SPARK] Closing down clientserver connection
+2026-04-23 22:31:19,317 [SPARK] Exception while sending command.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 539, in send_command
+    raise Py4JNetworkError(
+        "Error while sending or receiving", e, proto.ERROR_ON_RECEIVE)
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+2026-04-23 22:31:19,324 [SPARK] Closing down clientserver connection
+2026-04-23 22:31:19,364 [SPARK] Closing down clientserver connection
+2026-04-23 22:31:20,797 [SPARK] Received command c on object id p0
+2026-04-23 22:31:21,419 [SPARK] === Batch 42 ===
+2026-04-23 22:31:22,677 [SPARK] Batch 42 written to output/processed_data.csv (5 rows)
+2026-04-23 22:31:30,703 [SPARK] Received command c on object id p0
+2026-04-23 22:31:30,781 [SPARK] === Batch 43 ===
+2026-04-23 22:31:32,068 [SPARK] Batch 43 written to output/processed_data.csv (5 rows)
+2026-04-23 22:31:40,858 [SPARK] Received command c on object id p0
+2026-04-23 22:31:41,514 [SPARK] === Batch 44 ===
+2026-04-23 22:31:42,772 [SPARK] Batch 44 written to output/processed_data.csv (5 rows)
+2026-04-23 22:31:50,806 [SPARK] Received command c on object id p0
+2026-04-23 22:31:50,891 [SPARK] === Batch 45 ===
+2026-04-23 22:31:52,176 [SPARK] Batch 45 written to output/processed_data.csv (5 rows)
+2026-04-23 22:32:00,761 [SPARK] Received command c on object id p0
+2026-04-23 22:32:00,844 [SPARK] === Batch 46 ===
+2026-04-23 22:32:02,135 [SPARK] Batch 46 written to output/processed_data.csv (5 rows)
+2026-04-23 22:32:10,869 [SPARK] Received command c on object id p0
+2026-04-23 22:32:10,925 [SPARK] === Batch 47 ===
+2026-04-23 22:32:12,218 [SPARK] Batch 47 written to output/processed_data.csv (5 rows)
+2026-04-23 22:32:20,571 [SPARK] Received command c on object id p0
+2026-04-23 22:32:21,217 [SPARK] === Batch 48 ===
+2026-04-23 22:32:22,531 [SPARK] Batch 48 written to output/processed_data.csv (5 rows)
+2026-04-23 22:32:30,936 [SPARK] Received command c on object id p0
+2026-04-23 22:32:31,581 [SPARK] === Batch 49 ===
+2026-04-23 22:32:32,821 [SPARK] Batch 49 written to output/processed_data.csv (5 rows)
+2026-04-23 22:32:40,573 [SPARK] Received command c on object id p0
+2026-04-23 22:32:40,633 [SPARK] === Batch 50 ===
+2026-04-23 22:32:41,840 [SPARK] Batch 50 written to output/processed_data.csv (5 rows)
+2026-04-23 22:32:50,886 [SPARK] Received command c on object id p0
+2026-04-23 22:32:51,571 [SPARK] === Batch 51 ===
+2026-04-23 22:32:52,858 [SPARK] Batch 51 written to output/processed_data.csv (5 rows)
+2026-04-23 22:33:00,737 [SPARK] Received command c on object id p0
+2026-04-23 22:33:00,806 [SPARK] === Batch 52 ===
+2026-04-23 22:33:02,098 [SPARK] Batch 52 written to output/processed_data.csv (5 rows)
+2026-04-23 22:33:10,993 [SPARK] Received command c on object id p0
+2026-04-23 22:33:11,667 [SPARK] === Batch 53 ===
+2026-04-23 22:33:12,951 [SPARK] Batch 53 written to output/processed_data.csv (5 rows)
+2026-04-23 22:33:20,740 [SPARK] Received command c on object id p0
+2026-04-23 22:33:20,826 [SPARK] === Batch 54 ===
+2026-04-23 22:33:22,140 [SPARK] Batch 54 written to output/processed_data.csv (5 rows)
+2026-04-23 22:33:30,785 [SPARK] Received command c on object id p0
+2026-04-23 22:33:31,416 [SPARK] === Batch 55 ===
+2026-04-23 22:33:32,721 [SPARK] Batch 55 written to output/processed_data.csv (5 rows)
+2026-04-23 22:33:40,791 [SPARK] Received command c on object id p0
+2026-04-23 22:33:40,880 [SPARK] === Batch 56 ===
+2026-04-23 22:33:42,205 [SPARK] Batch 56 written to output/processed_data.csv (5 rows)
+2026-04-23 22:33:51,000 [SPARK] Received command c on object id p0
+2026-04-23 22:33:51,406 [SPARK] === Batch 57 ===
+2026-04-23 22:33:53,440 [SPARK] Batch 57 written to output/processed_data.csv (5 rows)
+2026-04-23 22:34:00,979 [SPARK] Received command c on object id p0
+2026-04-23 22:34:01,723 [SPARK] === Batch 58 ===
+2026-04-23 22:34:03,653 [SPARK] Batch 58 written to output/processed_data.csv (5 rows)
+2026-04-23 22:34:10,999 [SPARK] Received command c on object id p0
+2026-04-23 22:34:11,831 [SPARK] === Batch 59 ===
+2026-04-23 22:34:13,496 [SPARK] Batch 59 written to output/processed_data.csv (5 rows)
+2026-04-23 22:34:20,925 [SPARK] Received command c on object id p0
+2026-04-23 22:34:21,607 [SPARK] === Batch 60 ===
+2026-04-23 22:34:22,951 [SPARK] Batch 60 written to output/processed_data.csv (5 rows)
+2026-04-23 22:34:30,892 [SPARK] Received command c on object id p0
+2026-04-23 22:34:31,543 [SPARK] === Batch 61 ===
+2026-04-23 22:34:32,843 [SPARK] Batch 61 written to output/processed_data.csv (5 rows)
+2026-04-23 22:34:38,299 [SPARK] Error while sending or receiving.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 503, in send_command
+    self.socket.sendall(command.encode("utf-8"))
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-04-23 22:34:38,301 [SPARK] Closing down clientserver connection
+2026-04-23 22:34:38,299 [SPARK] Error while python server was waiting fora message
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 566, in wait_for_commands
+    command = smart_decode(self.stream.readline())[:-1]
+                           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-04-23 22:34:38,301 [SPARK] Closing down clientserver connection
+2026-04-23 22:34:38,301 [SPARK] Exception while sending command.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 503, in send_command
+    self.socket.sendall(command.encode("utf-8"))
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 506, in send_command
+    raise Py4JNetworkError(
+        "Error while sending", e, proto.ERROR_ON_SEND)
+py4j.protocol.Py4JNetworkError: Error while sending
+2026-04-23 22:34:40,316 [SPARK] Closing down clientserver connection
+2026-04-23 22:34:40,358 [SPARK] Closing down clientserver connection
+2026-04-23 22:34:40,385 [SPARK] Closing down clientserver connection
+2026-04-23 22:34:40,386 [SPARK] Closing down clientserver connection
+2026-04-23 22:38:39,872 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:39:02,716 [SPARK] Callback Server Starting
+2026-04-23 22:39:02,717 [SPARK] Socket listening on ('127.0.0.1', 52502)
+2026-04-23 22:39:04,317 [SPARK] Streaming query started. Waiting for data…
+2026-04-23 22:39:13,450 [SPARK] Python Server ready to receive messages
+2026-04-23 22:39:13,451 [SPARK] Received command c on object id p0
+2026-04-23 22:39:15,875 [SPARK] Received command c on object id p0
+2026-04-23 22:39:22,223 [SPARK] === Batch 1 ===
+2026-04-23 22:39:36,078 [SPARK] Batch 1 written to output/processed_data.csv (3 rows)
+2026-04-23 22:39:38,081 [SPARK] Received command c on object id p0
+2026-04-23 22:39:39,397 [SPARK] === Batch 2 ===
+2026-04-23 22:39:42,886 [SPARK] Starting Spark Structured Streaming job…
+2026-04-23 22:39:44,061 [SPARK] Batch 2 written to output/processed_data.csv (6 rows)
+2026-04-23 22:39:46,121 [SPARK] Received command c on object id p0
+2026-04-23 22:39:46,421 [SPARK] === Batch 3 ===
+2026-04-23 22:39:49,536 [SPARK] Batch 3 written to output/processed_data.csv (4 rows)
+2026-04-23 22:39:51,616 [SPARK] Received command c on object id p0
+2026-04-23 22:39:52,704 [SPARK] === Batch 4 ===
+2026-04-23 22:39:55,350 [SPARK] Batch 4 written to output/processed_data.csv (3 rows)
+2026-04-23 22:40:00,146 [SPARK] Callback Server Starting
+2026-04-23 22:40:00,146 [SPARK] Socket listening on ('127.0.0.1', 52532)
+2026-04-23 22:40:00,883 [SPARK] Received command c on object id p0
+2026-04-23 22:40:01,288 [SPARK] Streaming query started. Waiting for data…
+2026-04-23 22:40:01,648 [SPARK] === Batch 5 ===
+2026-04-23 22:40:04,982 [SPARK] Batch 5 written to output/processed_data.csv (5 rows)
+2026-04-23 22:40:06,095 [SPARK] Python Server ready to receive messages
+2026-04-23 22:40:06,095 [SPARK] Received command c on object id p0
+2026-04-23 22:40:11,053 [SPARK] Received command c on object id p0
+2026-04-23 22:40:11,075 [SPARK] Received command c on object id p0
+2026-04-23 22:40:11,882 [SPARK] === Batch 6 ===
+2026-04-23 22:40:13,130 [SPARK] === Batch 1 ===
+2026-04-23 22:40:14,228 [SPARK] Batch 6 written to output/processed_data.csv (4 rows)
+2026-04-23 22:40:16,908 [SPARK] Batch 1 written to output/processed_data.csv (3 rows)
+2026-04-23 22:40:21,173 [SPARK] Received command c on object id p0
+2026-04-23 22:40:21,573 [SPARK] Received command c on object id p0
+2026-04-23 22:40:22,983 [SPARK] === Batch 7 ===
+2026-04-23 22:40:23,810 [SPARK] === Batch 2 ===
+2026-04-23 22:40:28,342 [SPARK] Batch 7 written to output/processed_data.csv (5 rows)
+2026-04-23 22:40:29,936 [SPARK] Batch 2 written to output/processed_data.csv (5 rows)
+2026-04-23 22:40:30,926 [SPARK] Received command c on object id p0
+2026-04-23 22:40:31,354 [SPARK] === Batch 8 ===
+2026-04-23 22:40:32,256 [SPARK] Received command c on object id p0
+2026-04-23 22:40:33,565 [SPARK] === Batch 3 ===
+2026-04-23 22:40:35,142 [SPARK] Batch 8 written to output/processed_data.csv (5 rows)
+2026-04-23 22:40:37,596 [SPARK] Batch 3 written to output/processed_data.csv (6 rows)
+2026-04-23 22:40:40,988 [SPARK] Received command c on object id p0
+2026-04-23 22:40:41,042 [SPARK] Received command c on object id p0
+2026-04-23 22:40:41,815 [SPARK] === Batch 4 ===
+2026-04-23 22:40:42,173 [SPARK] === Batch 9 ===
+2026-04-23 22:40:45,708 [SPARK] Batch 4 written to output/processed_data.csv (4 rows)
+2026-04-23 22:40:45,961 [SPARK] Batch 9 written to output/processed_data.csv (5 rows)
+2026-04-23 22:40:51,022 [SPARK] Received command c on object id p0
+2026-04-23 22:40:51,054 [SPARK] Received command c on object id p0
+2026-04-23 22:40:51,795 [SPARK] === Batch 10 ===
+2026-04-23 22:40:52,708 [SPARK] === Batch 5 ===
+2026-04-23 22:40:55,324 [SPARK] Batch 10 written to output/processed_data.csv (5 rows)
+2026-04-23 22:40:55,886 [SPARK] Batch 5 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:00,911 [SPARK] Received command c on object id p0
+2026-04-23 22:41:00,979 [SPARK] Received command c on object id p0
+2026-04-23 22:41:02,343 [SPARK] === Batch 6 ===
+2026-04-23 22:41:02,392 [SPARK] === Batch 11 ===
+2026-04-23 22:41:05,834 [SPARK] Batch 11 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:06,168 [SPARK] Batch 6 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:10,947 [SPARK] Received command c on object id p0
+2026-04-23 22:41:10,966 [SPARK] Received command c on object id p0
+2026-04-23 22:41:11,857 [SPARK] === Batch 12 ===
+2026-04-23 22:41:12,177 [SPARK] === Batch 7 ===
+2026-04-23 22:41:15,239 [SPARK] Batch 12 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:15,557 [SPARK] Batch 7 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:20,859 [SPARK] Received command c on object id p0
+2026-04-23 22:41:20,921 [SPARK] Received command c on object id p0
+2026-04-23 22:41:21,059 [SPARK] === Batch 8 ===
+2026-04-23 22:41:21,736 [SPARK] === Batch 13 ===
+2026-04-23 22:41:22,416 [SPARK] Batch 8 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:23,444 [SPARK] Batch 13 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:23,509 [SPARK] Error while sending or receiving.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 503, in send_command
+    self.socket.sendall(command.encode("utf-8"))
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-04-23 22:41:23,511 [SPARK] Error while receiving.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-04-23 22:41:23,514 [SPARK] Error while python server was waiting fora message
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 566, in wait_for_commands
+    command = smart_decode(self.stream.readline())[:-1]
+                           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-04-23 22:41:23,515 [SPARK] Closing down clientserver connection
+2026-04-23 22:41:23,518 [SPARK] Closing down clientserver connection
+2026-04-23 22:41:23,519 [SPARK] Closing down clientserver connection
+2026-04-23 22:41:23,521 [SPARK] Exception while sending command.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 503, in send_command
+    self.socket.sendall(command.encode("utf-8"))
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 506, in send_command
+    raise Py4JNetworkError(
+        "Error while sending", e, proto.ERROR_ON_SEND)
+py4j.protocol.Py4JNetworkError: Error while sending
+2026-04-23 22:41:23,521 [SPARK] Exception while sending command.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 539, in send_command
+    raise Py4JNetworkError(
+        "Error while sending or receiving", e, proto.ERROR_ON_RECEIVE)
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+2026-04-23 22:41:23,525 [SPARK] Closing down clientserver connection
+2026-04-23 22:41:25,539 [SPARK] Closing down clientserver connection
+2026-04-23 22:41:25,590 [SPARK] Closing down clientserver connection
+2026-04-23 22:41:25,591 [SPARK] Closing down clientserver connection
+2026-04-23 22:41:30,815 [SPARK] Received command c on object id p0
+2026-04-23 22:41:31,700 [SPARK] === Batch 14 ===
+2026-04-23 22:41:33,809 [SPARK] Batch 14 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:40,942 [SPARK] Received command c on object id p0
+2026-04-23 22:41:41,853 [SPARK] === Batch 15 ===
+2026-04-23 22:41:43,938 [SPARK] Batch 15 written to output/processed_data.csv (5 rows)
+2026-04-23 22:41:50,863 [SPARK] Received command c on object id p0
+2026-04-23 22:41:51,187 [SPARK] === Batch 16 ===
+2026-04-23 22:41:53,200 [SPARK] Batch 16 written to output/processed_data.csv (5 rows)
+2026-04-23 22:42:01,116 [SPARK] Received command c on object id p0
+2026-04-23 22:42:01,434 [SPARK] === Batch 17 ===
+2026-04-23 22:42:03,411 [SPARK] Batch 17 written to output/processed_data.csv (5 rows)
+2026-04-23 22:42:10,943 [SPARK] Received command c on object id p0
+2026-04-23 22:42:11,742 [SPARK] === Batch 18 ===
+2026-04-23 22:42:13,824 [SPARK] Batch 18 written to output/processed_data.csv (5 rows)
+2026-04-23 22:42:21,048 [SPARK] Received command c on object id p0
+2026-04-23 22:42:21,862 [SPARK] === Batch 19 ===
+2026-04-23 22:42:24,320 [SPARK] Batch 19 written to output/processed_data.csv (5 rows)
+2026-04-23 22:42:31,085 [SPARK] Received command c on object id p0
+2026-04-23 22:42:31,859 [SPARK] === Batch 20 ===
+2026-04-23 22:42:34,190 [SPARK] Batch 20 written to output/processed_data.csv (5 rows)
+2026-04-23 22:42:40,818 [SPARK] Received command c on object id p0
+2026-04-23 22:42:41,457 [SPARK] === Batch 21 ===
+2026-04-23 22:42:43,187 [SPARK] Batch 21 written to output/processed_data.csv (5 rows)
+2026-04-23 22:42:51,022 [SPARK] Received command c on object id p0
+2026-04-23 22:42:51,349 [SPARK] === Batch 22 ===
+2026-04-23 22:42:53,333 [SPARK] Batch 22 written to output/processed_data.csv (5 rows)
+2026-04-23 22:43:00,889 [SPARK] Received command c on object id p0
+2026-04-23 22:43:01,509 [SPARK] === Batch 23 ===
+2026-04-23 22:43:03,522 [SPARK] Batch 23 written to output/processed_data.csv (5 rows)
+2026-04-23 22:43:10,899 [SPARK] Received command c on object id p0
+2026-04-23 22:43:11,737 [SPARK] === Batch 24 ===
+2026-04-23 22:43:13,430 [SPARK] Batch 24 written to output/processed_data.csv (5 rows)
+2026-04-23 22:43:21,095 [SPARK] Received command c on object id p0
+2026-04-23 22:43:21,343 [SPARK] === Batch 25 ===
+2026-04-23 22:43:23,143 [SPARK] Batch 25 written to output/processed_data.csv (5 rows)
+2026-04-23 22:43:31,030 [SPARK] Received command c on object id p0
+2026-04-23 22:43:31,334 [SPARK] === Batch 26 ===
+2026-04-23 22:43:33,305 [SPARK] Batch 26 written to output/processed_data.csv (5 rows)
+2026-04-23 22:43:41,056 [SPARK] Received command c on object id p0
+2026-04-23 22:43:41,614 [SPARK] === Batch 27 ===
+2026-04-23 22:43:43,729 [SPARK] Batch 27 written to output/processed_data.csv (5 rows)
+2026-04-23 22:43:50,802 [SPARK] Received command c on object id p0
+2026-04-23 22:43:51,620 [SPARK] === Batch 28 ===
+2026-04-23 22:43:53,506 [SPARK] Batch 28 written to output/processed_data.csv (5 rows)
+2026-04-23 22:44:00,882 [SPARK] Received command c on object id p0
+2026-04-23 22:44:01,660 [SPARK] === Batch 29 ===
+2026-04-23 22:44:03,387 [SPARK] Batch 29 written to output/processed_data.csv (5 rows)
+2026-04-23 22:44:10,701 [SPARK] Received command c on object id p0
+2026-04-23 22:44:11,469 [SPARK] === Batch 30 ===
+2026-04-23 22:44:13,368 [SPARK] Batch 30 written to output/processed_data.csv (5 rows)
+2026-04-23 22:44:20,868 [SPARK] Received command c on object id p0
+2026-04-23 22:44:21,638 [SPARK] === Batch 31 ===
+2026-04-23 22:44:23,355 [SPARK] Batch 31 written to output/processed_data.csv (5 rows)
+2026-04-23 22:44:30,680 [SPARK] Received command c on object id p0
+2026-04-23 22:44:31,496 [SPARK] === Batch 32 ===
+2026-04-23 22:44:33,241 [SPARK] Batch 32 written to output/processed_data.csv (5 rows)
+2026-04-23 22:44:40,712 [SPARK] Received command c on object id p0
+2026-04-23 22:44:41,501 [SPARK] === Batch 33 ===
+2026-04-23 22:44:43,190 [SPARK] Batch 33 written to output/processed_data.csv (5 rows)
+2026-04-23 22:44:50,743 [SPARK] Received command c on object id p0
+2026-04-23 22:44:51,537 [SPARK] === Batch 34 ===
+2026-04-23 22:44:53,281 [SPARK] Batch 34 written to output/processed_data.csv (5 rows)
+2026-04-23 22:45:00,947 [SPARK] Received command c on object id p0
+2026-04-23 22:45:01,199 [SPARK] === Batch 35 ===
+2026-04-23 22:45:03,191 [SPARK] Batch 35 written to output/processed_data.csv (5 rows)
+2026-04-23 22:45:11,099 [SPARK] Received command c on object id p0
+2026-04-23 22:45:11,833 [SPARK] === Batch 36 ===
+2026-04-23 22:45:13,498 [SPARK] Batch 36 written to output/processed_data.csv (5 rows)
+2026-04-23 22:45:20,786 [SPARK] Received command c on object id p0
+2026-04-23 22:45:21,551 [SPARK] === Batch 37 ===
+2026-04-23 22:45:23,434 [SPARK] Batch 37 written to output/processed_data.csv (5 rows)
+2026-04-23 22:45:30,949 [SPARK] Received command c on object id p0
+2026-04-23 22:45:31,743 [SPARK] === Batch 38 ===
+2026-04-23 22:45:33,373 [SPARK] Batch 38 written to output/processed_data.csv (5 rows)
+2026-04-23 22:45:40,674 [SPARK] Received command c on object id p0
+2026-04-23 22:45:41,451 [SPARK] === Batch 39 ===
+2026-04-23 22:45:43,087 [SPARK] Batch 39 written to output/processed_data.csv (5 rows)
+2026-04-23 22:45:50,942 [SPARK] Received command c on object id p0
+2026-04-23 22:45:51,655 [SPARK] === Batch 40 ===
+2026-04-23 22:45:53,559 [SPARK] Batch 40 written to output/processed_data.csv (5 rows)
+2026-04-23 22:46:00,690 [SPARK] Received command c on object id p0
+2026-04-23 22:46:01,454 [SPARK] === Batch 41 ===
+2026-04-23 22:46:03,129 [SPARK] Batch 41 written to output/processed_data.csv (5 rows)
+2026-04-23 22:46:10,661 [SPARK] Received command c on object id p0
+2026-04-23 22:46:11,405 [SPARK] === Batch 42 ===
+2026-04-23 22:46:13,249 [SPARK] Batch 42 written to output/processed_data.csv (5 rows)
+2026-04-23 22:46:20,692 [SPARK] Received command c on object id p0
+2026-04-23 22:46:21,446 [SPARK] === Batch 43 ===
+2026-04-23 22:46:23,101 [SPARK] Batch 43 written to output/processed_data.csv (5 rows)
+2026-04-23 22:46:30,632 [SPARK] Received command c on object id p0
+2026-04-23 22:46:31,391 [SPARK] === Batch 44 ===
+2026-04-23 22:46:32,993 [SPARK] Batch 44 written to output/processed_data.csv (5 rows)
+2026-04-23 22:46:40,718 [SPARK] Received command c on object id p0
+2026-04-23 22:46:41,486 [SPARK] === Batch 45 ===
+2026-04-23 22:46:43,318 [SPARK] Batch 45 written to output/processed_data.csv (5 rows)
+2026-04-23 22:46:50,789 [SPARK] Received command c on object id p0
+2026-04-23 22:46:51,039 [SPARK] === Batch 46 ===
+2026-04-23 22:46:52,768 [SPARK] Batch 46 written to output/processed_data.csv (5 rows)
+2026-04-23 22:47:00,966 [SPARK] Received command c on object id p0
+2026-04-23 22:47:01,739 [SPARK] === Batch 47 ===
+2026-04-23 22:47:03,645 [SPARK] Batch 47 written to output/processed_data.csv (5 rows)
+2026-04-23 22:47:10,944 [SPARK] Received command c on object id p0
+2026-04-23 22:47:11,197 [SPARK] === Batch 48 ===
+2026-04-23 22:47:12,833 [SPARK] Batch 48 written to output/processed_data.csv (5 rows)
+2026-04-23 22:47:20,915 [SPARK] Received command c on object id p0
+2026-04-23 22:47:21,664 [SPARK] === Batch 49 ===
+2026-04-23 22:47:23,301 [SPARK] Batch 49 written to output/processed_data.csv (5 rows)
+2026-04-23 22:47:30,905 [SPARK] Received command c on object id p0
+2026-04-23 22:47:31,918 [SPARK] === Batch 50 ===
+2026-04-23 22:47:33,476 [SPARK] Batch 50 written to output/processed_data.csv (5 rows)
+2026-04-23 22:47:41,062 [SPARK] Received command c on object id p0
+2026-04-23 22:47:41,832 [SPARK] === Batch 51 ===
+2026-04-23 22:47:43,461 [SPARK] Batch 51 written to output/processed_data.csv (5 rows)
+2026-04-23 22:47:50,851 [SPARK] Received command c on object id p0
+2026-04-23 22:47:51,634 [SPARK] === Batch 52 ===
+2026-04-23 22:47:53,413 [SPARK] Batch 52 written to output/processed_data.csv (5 rows)
+2026-04-23 22:48:00,933 [SPARK] Received command c on object id p0
+2026-04-23 22:48:01,675 [SPARK] === Batch 53 ===
+2026-04-23 22:48:03,273 [SPARK] Batch 53 written to output/processed_data.csv (4 rows)
+2026-04-23 22:48:10,859 [SPARK] Received command c on object id p0
+2026-04-23 22:48:11,632 [SPARK] === Batch 54 ===
+2026-04-23 22:48:13,556 [SPARK] Batch 54 written to output/processed_data.csv (5 rows)
+2026-04-23 22:48:21,137 [SPARK] Received command c on object id p0
+2026-04-23 22:48:21,963 [SPARK] === Batch 55 ===
+2026-04-23 22:48:23,601 [SPARK] Batch 55 written to output/processed_data.csv (5 rows)
+2026-04-23 22:48:30,825 [SPARK] Received command c on object id p0
+2026-04-23 22:48:31,598 [SPARK] === Batch 56 ===
+2026-04-23 22:48:33,286 [SPARK] Batch 56 written to output/processed_data.csv (5 rows)
+2026-04-23 22:48:41,061 [SPARK] Received command c on object id p0
+2026-04-23 22:48:41,299 [SPARK] === Batch 57 ===
+2026-04-23 22:48:42,948 [SPARK] Batch 57 written to output/processed_data.csv (5 rows)
+2026-04-23 22:48:50,976 [SPARK] Received command c on object id p0
+2026-04-23 22:48:51,221 [SPARK] === Batch 58 ===
+2026-04-23 22:48:52,792 [SPARK] Batch 58 written to output/processed_data.csv (5 rows)
+2026-04-23 22:49:01,065 [SPARK] Received command c on object id p0
+2026-04-23 22:49:01,321 [SPARK] === Batch 59 ===
+2026-04-23 22:49:03,152 [SPARK] Batch 59 written to output/processed_data.csv (5 rows)
+2026-04-23 22:49:11,036 [SPARK] Received command c on object id p0
+2026-04-23 22:49:11,303 [SPARK] === Batch 60 ===
+2026-04-23 22:49:12,899 [SPARK] Batch 60 written to output/processed_data.csv (5 rows)
+2026-04-23 22:49:20,851 [SPARK] Received command c on object id p0
+2026-04-23 22:49:21,606 [SPARK] === Batch 61 ===
+2026-04-23 22:49:23,449 [SPARK] Batch 61 written to output/processed_data.csv (5 rows)
+2026-04-23 22:49:31,023 [SPARK] Received command c on object id p0
+2026-04-23 22:49:31,280 [SPARK] === Batch 62 ===
+2026-04-23 22:49:32,853 [SPARK] Batch 62 written to output/processed_data.csv (5 rows)
+2026-04-23 22:49:40,931 [SPARK] Received command c on object id p0
+2026-04-23 22:49:41,180 [SPARK] === Batch 63 ===
+2026-04-23 22:49:42,773 [SPARK] Batch 63 written to output/processed_data.csv (5 rows)
+2026-04-23 22:49:50,989 [SPARK] Received command c on object id p0
+2026-04-23 22:49:51,995 [SPARK] === Batch 64 ===
+2026-04-23 22:49:54,345 [SPARK] Batch 64 written to output/processed_data.csv (5 rows)
+2026-04-23 22:50:00,979 [SPARK] Received command c on object id p0
+2026-04-23 22:50:01,244 [SPARK] === Batch 65 ===
+2026-04-23 22:50:02,902 [SPARK] Batch 65 written to output/processed_data.csv (5 rows)
+2026-04-23 22:50:10,980 [SPARK] Received command c on object id p0
+2026-04-23 22:50:11,789 [SPARK] === Batch 66 ===
+2026-04-23 22:50:14,029 [SPARK] Batch 66 written to output/processed_data.csv (5 rows)
+2026-04-23 22:50:21,078 [SPARK] Received command c on object id p0
+2026-04-23 22:50:21,405 [SPARK] === Batch 67 ===
+2026-04-23 22:50:22,661 [SPARK] Batch 67 written to output/processed_data.csv (5 rows)
+2026-04-23 22:50:30,999 [SPARK] Received command c on object id p0
+2026-04-23 22:50:31,740 [SPARK] === Batch 68 ===
+2026-04-23 22:50:33,310 [SPARK] Batch 68 written to output/processed_data.csv (5 rows)
+2026-04-23 22:50:40,844 [SPARK] Received command c on object id p0
+2026-04-23 22:50:41,641 [SPARK] === Batch 69 ===
+2026-04-23 22:50:43,635 [SPARK] Batch 69 written to output/processed_data.csv (5 rows)
+2026-04-23 22:50:50,738 [SPARK] Received command c on object id p0
+2026-04-23 22:50:51,466 [SPARK] === Batch 70 ===
+2026-04-23 22:50:53,066 [SPARK] Batch 70 written to output/processed_data.csv (5 rows)
+2026-04-23 22:51:00,938 [SPARK] Received command c on object id p0
+2026-04-23 22:51:01,350 [SPARK] === Batch 71 ===
+2026-04-23 22:51:02,933 [SPARK] Batch 71 written to output/processed_data.csv (5 rows)
+2026-04-23 22:51:11,244 [SPARK] Received command c on object id p0
+2026-04-23 22:51:12,013 [SPARK] === Batch 72 ===
+2026-04-23 22:51:13,660 [SPARK] Batch 72 written to output/processed_data.csv (5 rows)
+2026-04-23 22:51:20,764 [SPARK] Received command c on object id p0
+2026-04-23 22:51:21,541 [SPARK] === Batch 73 ===
+2026-04-23 22:51:23,137 [SPARK] Batch 73 written to output/processed_data.csv (5 rows)
+2026-04-23 22:51:30,802 [SPARK] Received command c on object id p0
+2026-04-23 22:51:31,046 [SPARK] === Batch 74 ===
+2026-04-23 22:51:32,711 [SPARK] Batch 74 written to output/processed_data.csv (5 rows)
+2026-04-23 22:51:40,875 [SPARK] Received command c on object id p0
+2026-04-23 22:51:41,704 [SPARK] === Batch 75 ===
+2026-04-23 22:51:43,373 [SPARK] Batch 75 written to output/processed_data.csv (5 rows)
+2026-04-23 22:51:50,938 [SPARK] Received command c on object id p0
+2026-04-23 22:51:51,656 [SPARK] === Batch 76 ===
+2026-04-23 22:51:53,367 [SPARK] Batch 76 written to output/processed_data.csv (5 rows)
+2026-04-23 22:52:00,740 [SPARK] Received command c on object id p0
+2026-04-23 22:52:01,492 [SPARK] === Batch 77 ===
+2026-04-23 22:52:03,090 [SPARK] Batch 77 written to output/processed_data.csv (5 rows)
+2026-04-23 22:52:10,693 [SPARK] Received command c on object id p0
+2026-04-23 22:52:10,915 [SPARK] === Batch 78 ===
+2026-04-23 22:52:12,546 [SPARK] Batch 78 written to output/processed_data.csv (5 rows)
+2026-04-23 22:52:20,895 [SPARK] Received command c on object id p0
+2026-04-23 22:52:21,129 [SPARK] === Batch 79 ===
+2026-04-23 22:52:22,684 [SPARK] Batch 79 written to output/processed_data.csv (5 rows)
+2026-04-23 22:52:30,872 [SPARK] Received command c on object id p0
+2026-04-23 22:52:31,619 [SPARK] === Batch 80 ===
+2026-04-23 22:52:33,311 [SPARK] Batch 80 written to output/processed_data.csv (5 rows)
+2026-04-23 22:52:40,787 [SPARK] Received command c on object id p0
+2026-04-23 22:52:40,984 [SPARK] === Batch 81 ===
+2026-04-23 22:52:42,614 [SPARK] Batch 81 written to output/processed_data.csv (5 rows)
+2026-04-23 22:52:50,840 [SPARK] Received command c on object id p0
+2026-04-23 22:52:51,650 [SPARK] === Batch 82 ===
+2026-04-23 22:52:53,614 [SPARK] Batch 82 written to output/processed_data.csv (5 rows)
+2026-04-23 22:53:00,903 [SPARK] Received command c on object id p0
+2026-04-23 22:53:01,118 [SPARK] === Batch 83 ===
+2026-04-23 22:53:02,672 [SPARK] Batch 83 written to output/processed_data.csv (5 rows)
+2026-04-23 22:53:11,078 [SPARK] Received command c on object id p0
+2026-04-23 22:53:11,305 [SPARK] === Batch 84 ===
+2026-04-23 22:53:12,990 [SPARK] Batch 84 written to output/processed_data.csv (5 rows)
+2026-04-23 22:53:20,959 [SPARK] Received command c on object id p0
+2026-04-23 22:53:21,180 [SPARK] === Batch 85 ===
+2026-04-23 22:53:22,657 [SPARK] Batch 85 written to output/processed_data.csv (5 rows)
+2026-04-23 22:53:30,741 [SPARK] Received command c on object id p0
+2026-04-23 22:53:31,533 [SPARK] === Batch 86 ===
+2026-04-23 22:53:33,130 [SPARK] Batch 86 written to output/processed_data.csv (5 rows)
+2026-04-23 22:53:40,954 [SPARK] Received command c on object id p0
+2026-04-23 22:53:41,685 [SPARK] === Batch 87 ===
+2026-04-23 22:53:43,254 [SPARK] Batch 87 written to output/processed_data.csv (5 rows)
+2026-04-23 22:53:50,692 [SPARK] Received command c on object id p0
+2026-04-23 22:53:51,189 [SPARK] === Batch 88 ===
+2026-04-23 22:53:52,737 [SPARK] Batch 88 written to output/processed_data.csv (5 rows)
+2026-04-23 22:54:01,023 [SPARK] Received command c on object id p0
+2026-04-23 22:54:01,249 [SPARK] === Batch 89 ===
+2026-04-23 22:54:02,807 [SPARK] Batch 89 written to output/processed_data.csv (5 rows)
+2026-04-23 22:54:10,917 [SPARK] Received command c on object id p0
+2026-04-23 22:54:11,674 [SPARK] === Batch 90 ===
+2026-04-23 22:54:13,234 [SPARK] Batch 90 written to output/processed_data.csv (5 rows)
+2026-04-23 22:54:20,891 [SPARK] Received command c on object id p0
+2026-04-23 22:54:21,619 [SPARK] === Batch 91 ===
+2026-04-23 22:54:23,154 [SPARK] Batch 91 written to output/processed_data.csv (5 rows)
+2026-04-23 22:54:30,884 [SPARK] Received command c on object id p0
+2026-04-23 22:54:31,279 [SPARK] === Batch 92 ===
+2026-04-23 22:54:32,858 [SPARK] Batch 92 written to output/processed_data.csv (5 rows)
+2026-04-23 22:54:40,897 [SPARK] Received command c on object id p0
+2026-04-23 22:54:41,147 [SPARK] === Batch 93 ===
+2026-04-23 22:54:42,745 [SPARK] Batch 93 written to output/processed_data.csv (5 rows)
+2026-04-23 22:54:50,733 [SPARK] Received command c on object id p0
+2026-04-23 22:54:51,322 [SPARK] === Batch 94 ===
+2026-04-23 22:54:52,927 [SPARK] Batch 94 written to output/processed_data.csv (5 rows)
+2026-04-23 22:55:00,991 [SPARK] Received command c on object id p0
+2026-04-23 22:55:01,224 [SPARK] === Batch 95 ===
+2026-04-23 22:55:02,805 [SPARK] Batch 95 written to output/processed_data.csv (5 rows)
+2026-04-23 22:55:11,099 [SPARK] Received command c on object id p0
+2026-04-23 22:55:11,848 [SPARK] === Batch 96 ===
+2026-04-23 22:55:13,466 [SPARK] Batch 96 written to output/processed_data.csv (5 rows)
+2026-04-23 22:55:20,797 [SPARK] Received command c on object id p0
+2026-04-23 22:55:21,375 [SPARK] === Batch 97 ===
+2026-04-23 22:55:22,896 [SPARK] Batch 97 written to output/processed_data.csv (5 rows)
+2026-04-23 22:55:30,894 [SPARK] Received command c on object id p0
+2026-04-23 22:55:31,138 [SPARK] === Batch 98 ===
+2026-04-23 22:55:32,679 [SPARK] Batch 98 written to output/processed_data.csv (5 rows)
+2026-04-23 22:55:40,767 [SPARK] Received command c on object id p0
+2026-04-23 22:55:41,502 [SPARK] === Batch 99 ===
+2026-04-23 22:55:43,058 [SPARK] Batch 99 written to output/processed_data.csv (5 rows)
+2026-04-23 22:55:50,886 [SPARK] Received command c on object id p0
+2026-04-23 22:55:51,457 [SPARK] === Batch 100 ===
+2026-04-23 22:55:53,015 [SPARK] Batch 100 written to output/processed_data.csv (5 rows)
+2026-04-23 22:56:00,851 [SPARK] Received command c on object id p0
+2026-04-23 22:56:01,480 [SPARK] === Batch 101 ===
+2026-04-23 22:56:02,973 [SPARK] Batch 101 written to output/processed_data.csv (5 rows)
+2026-04-23 22:56:10,811 [SPARK] Received command c on object id p0
+2026-04-23 22:56:11,025 [SPARK] === Batch 102 ===
+2026-04-23 22:56:12,788 [SPARK] Batch 102 written to output/processed_data.csv (5 rows)
+2026-04-23 22:56:20,866 [SPARK] Received command c on object id p0
+2026-04-23 22:56:21,614 [SPARK] === Batch 103 ===
+2026-04-23 22:56:23,201 [SPARK] Batch 103 written to output/processed_data.csv (5 rows)
+2026-04-23 22:56:30,964 [SPARK] Received command c on object id p0
+2026-04-23 22:56:31,697 [SPARK] === Batch 104 ===
+2026-04-23 22:56:33,236 [SPARK] Batch 104 written to output/processed_data.csv (5 rows)
+2026-04-23 22:56:40,923 [SPARK] Received command c on object id p0
+2026-04-23 22:56:41,645 [SPARK] === Batch 105 ===
+2026-04-23 22:56:43,068 [SPARK] Batch 105 written to output/processed_data.csv (5 rows)
+2026-04-23 22:56:50,869 [SPARK] Received command c on object id p0
+2026-04-23 22:56:51,584 [SPARK] === Batch 106 ===
+2026-04-23 22:56:53,187 [SPARK] Batch 106 written to output/processed_data.csv (5 rows)
+2026-04-23 22:57:00,969 [SPARK] Received command c on object id p0
+2026-04-23 22:57:01,657 [SPARK] === Batch 107 ===
+2026-04-23 22:57:03,211 [SPARK] Batch 107 written to output/processed_data.csv (5 rows)
+2026-04-23 22:57:10,966 [SPARK] Received command c on object id p0
+2026-04-23 22:57:11,211 [SPARK] === Batch 108 ===
+2026-04-23 22:57:12,790 [SPARK] Batch 108 written to output/processed_data.csv (5 rows)
+2026-04-23 22:57:20,942 [SPARK] Received command c on object id p0
+2026-04-23 22:57:21,695 [SPARK] === Batch 109 ===
+2026-04-23 22:57:23,248 [SPARK] Batch 109 written to output/processed_data.csv (5 rows)
+2026-04-23 22:57:30,941 [SPARK] Received command c on object id p0
+2026-04-23 22:57:31,685 [SPARK] === Batch 110 ===
+2026-04-23 22:57:33,269 [SPARK] Batch 110 written to output/processed_data.csv (5 rows)
+2026-04-23 22:57:40,969 [SPARK] Received command c on object id p0
+2026-04-23 22:57:41,693 [SPARK] === Batch 111 ===
+2026-04-23 22:57:43,164 [SPARK] Batch 111 written to output/processed_data.csv (5 rows)
+2026-04-23 22:57:50,753 [SPARK] Received command c on object id p0
+2026-04-23 22:57:51,479 [SPARK] === Batch 112 ===
+2026-04-23 22:57:53,051 [SPARK] Batch 112 written to output/processed_data.csv (5 rows)
+2026-04-23 22:58:01,027 [SPARK] Received command c on object id p0
+2026-04-23 22:58:01,788 [SPARK] === Batch 113 ===
+2026-04-23 22:58:03,361 [SPARK] Batch 113 written to output/processed_data.csv (5 rows)
+2026-04-23 22:58:10,865 [SPARK] Received command c on object id p0
+2026-04-23 22:58:11,652 [SPARK] === Batch 114 ===
+2026-04-23 22:58:13,272 [SPARK] Batch 114 written to output/processed_data.csv (5 rows)
+2026-04-23 22:58:20,841 [SPARK] Received command c on object id p0
+2026-04-23 22:58:21,582 [SPARK] === Batch 115 ===
+2026-04-23 22:58:23,174 [SPARK] Batch 115 written to output/processed_data.csv (5 rows)
+2026-04-23 22:58:31,945 [SPARK] Received command c on object id p0
+2026-04-23 22:58:32,928 [SPARK] === Batch 116 ===
+2026-04-23 22:58:34,898 [SPARK] Batch 116 written to output/processed_data.csv (5 rows)
+2026-04-23 22:58:40,901 [SPARK] Received command c on object id p0
+2026-04-23 22:58:41,128 [SPARK] === Batch 117 ===
+2026-04-23 22:58:42,640 [SPARK] Batch 117 written to output/processed_data.csv (5 rows)
+2026-04-23 22:58:51,109 [SPARK] Received command c on object id p0
+2026-04-23 22:58:51,887 [SPARK] === Batch 118 ===
+2026-04-23 22:58:53,393 [SPARK] Batch 118 written to output/processed_data.csv (5 rows)
+2026-04-23 22:59:00,997 [SPARK] Received command c on object id p0
+2026-04-23 22:59:01,763 [SPARK] === Batch 119 ===
+2026-04-23 22:59:03,393 [SPARK] Batch 119 written to output/processed_data.csv (5 rows)
+2026-04-23 22:59:10,978 [SPARK] Received command c on object id p0
+2026-04-23 22:59:11,739 [SPARK] === Batch 120 ===
+2026-04-23 22:59:13,323 [SPARK] Batch 120 written to output/processed_data.csv (5 rows)
+2026-04-23 22:59:21,070 [SPARK] Received command c on object id p0
+2026-04-23 22:59:21,847 [SPARK] === Batch 121 ===
+2026-04-23 22:59:23,371 [SPARK] Batch 121 written to output/processed_data.csv (5 rows)
+2026-04-23 22:59:30,751 [SPARK] Received command c on object id p0
+2026-04-23 22:59:31,487 [SPARK] === Batch 122 ===
+2026-04-23 22:59:32,978 [SPARK] Batch 122 written to output/processed_data.csv (5 rows)
+2026-04-23 22:59:41,075 [SPARK] Received command c on object id p0
+2026-04-23 22:59:41,838 [SPARK] === Batch 123 ===
+2026-04-23 22:59:43,358 [SPARK] Batch 123 written to output/processed_data.csv (5 rows)
+2026-04-23 22:59:50,829 [SPARK] Received command c on object id p0
+2026-04-23 22:59:51,611 [SPARK] === Batch 124 ===
+2026-04-23 22:59:53,205 [SPARK] Batch 124 written to output/processed_data.csv (5 rows)
+2026-04-23 23:00:01,087 [SPARK] Received command c on object id p0
+2026-04-23 23:00:01,855 [SPARK] === Batch 125 ===
+2026-04-23 23:00:03,422 [SPARK] Batch 125 written to output/processed_data.csv (5 rows)
+2026-04-23 23:00:11,009 [SPARK] Received command c on object id p0
+2026-04-23 23:00:11,754 [SPARK] === Batch 126 ===
+2026-04-23 23:00:13,306 [SPARK] Batch 126 written to output/processed_data.csv (5 rows)
+2026-04-23 23:00:20,864 [SPARK] Received command c on object id p0
+2026-04-23 23:00:21,611 [SPARK] === Batch 127 ===
+2026-04-23 23:00:23,182 [SPARK] Batch 127 written to output/processed_data.csv (5 rows)
+2026-04-23 23:00:31,130 [SPARK] Received command c on object id p0
+2026-04-23 23:00:31,882 [SPARK] === Batch 128 ===
+2026-04-23 23:00:33,486 [SPARK] Batch 128 written to output/processed_data.csv (5 rows)
+2026-04-23 23:00:40,908 [SPARK] Received command c on object id p0
+2026-04-23 23:00:41,628 [SPARK] === Batch 129 ===
+2026-04-23 23:00:43,219 [SPARK] Batch 129 written to output/processed_data.csv (5 rows)
+2026-04-23 23:00:50,844 [SPARK] Received command c on object id p0
+2026-04-23 23:00:51,569 [SPARK] === Batch 130 ===
+2026-04-23 23:00:53,112 [SPARK] Batch 130 written to output/processed_data.csv (5 rows)
+2026-04-23 23:01:00,794 [SPARK] Received command c on object id p0
+2026-04-23 23:01:01,495 [SPARK] === Batch 131 ===
+2026-04-23 23:01:03,044 [SPARK] Batch 131 written to output/processed_data.csv (4 rows)
+2026-04-23 23:01:10,895 [SPARK] Received command c on object id p0
+2026-04-23 23:01:11,606 [SPARK] === Batch 132 ===
+2026-04-23 23:01:13,199 [SPARK] Batch 132 written to output/processed_data.csv (5 rows)
+2026-04-23 23:01:20,838 [SPARK] Received command c on object id p0
+2026-04-23 23:01:21,565 [SPARK] === Batch 133 ===
+2026-04-23 23:01:23,101 [SPARK] Batch 133 written to output/processed_data.csv (5 rows)
+2026-04-23 23:01:31,000 [SPARK] Received command c on object id p0
+2026-04-23 23:01:31,717 [SPARK] === Batch 134 ===
+2026-04-23 23:01:33,279 [SPARK] Batch 134 written to output/processed_data.csv (5 rows)
+2026-04-23 23:01:40,886 [SPARK] Received command c on object id p0
+2026-04-23 23:01:41,116 [SPARK] === Batch 135 ===
+2026-04-23 23:01:42,681 [SPARK] Batch 135 written to output/processed_data.csv (5 rows)
+2026-04-23 23:01:50,819 [SPARK] Received command c on object id p0
+2026-04-23 23:01:51,081 [SPARK] === Batch 136 ===
+2026-04-23 23:01:52,612 [SPARK] Batch 136 written to output/processed_data.csv (5 rows)
+2026-04-23 23:02:00,743 [SPARK] Received command c on object id p0
+2026-04-23 23:02:01,469 [SPARK] === Batch 137 ===
+2026-04-23 23:02:03,035 [SPARK] Batch 137 written to output/processed_data.csv (5 rows)
+2026-04-23 23:02:10,926 [SPARK] Received command c on object id p0
+2026-04-23 23:02:11,639 [SPARK] === Batch 138 ===
+2026-04-23 23:02:13,201 [SPARK] Batch 138 written to output/processed_data.csv (5 rows)
+2026-04-23 23:02:20,858 [SPARK] Received command c on object id p0
+2026-04-23 23:02:21,581 [SPARK] === Batch 139 ===
+2026-04-23 23:02:23,117 [SPARK] Batch 139 written to output/processed_data.csv (5 rows)
+2026-04-23 23:02:30,914 [SPARK] Received command c on object id p0
+2026-04-23 23:02:31,678 [SPARK] === Batch 140 ===
+2026-04-23 23:02:33,239 [SPARK] Batch 140 written to output/processed_data.csv (5 rows)
+2026-04-23 23:02:40,739 [SPARK] Received command c on object id p0
+2026-04-23 23:02:40,973 [SPARK] === Batch 141 ===
+2026-04-23 23:02:42,490 [SPARK] Batch 141 written to output/processed_data.csv (5 rows)
+2026-04-23 23:02:50,958 [SPARK] Received command c on object id p0
+2026-04-23 23:02:51,201 [SPARK] === Batch 142 ===
+2026-04-23 23:02:53,187 [SPARK] Batch 142 written to output/processed_data.csv (5 rows)
+2026-04-23 23:03:01,006 [SPARK] Received command c on object id p0
+2026-04-23 23:03:01,251 [SPARK] === Batch 143 ===
+2026-04-23 23:03:03,111 [SPARK] Batch 143 written to output/processed_data.csv (5 rows)
+2026-04-23 23:03:10,845 [SPARK] Received command c on object id p0
+2026-04-23 23:03:11,687 [SPARK] === Batch 144 ===
+2026-04-23 23:03:13,278 [SPARK] Batch 144 written to output/processed_data.csv (5 rows)
+2026-04-23 23:03:20,940 [SPARK] Received command c on object id p0
+2026-04-23 23:03:21,689 [SPARK] === Batch 145 ===
+2026-04-23 23:03:23,295 [SPARK] Batch 145 written to output/processed_data.csv (5 rows)
+2026-04-23 23:03:30,809 [SPARK] Received command c on object id p0
+2026-04-23 23:03:31,575 [SPARK] === Batch 146 ===
+2026-04-23 23:03:33,125 [SPARK] Batch 146 written to output/processed_data.csv (5 rows)
+2026-04-23 23:03:40,863 [SPARK] Received command c on object id p0
+2026-04-23 23:03:41,607 [SPARK] === Batch 147 ===
+2026-04-23 23:03:43,209 [SPARK] Batch 147 written to output/processed_data.csv (5 rows)
+2026-04-23 23:03:50,818 [SPARK] Received command c on object id p0
+2026-04-23 23:03:51,570 [SPARK] === Batch 148 ===
+2026-04-23 23:03:53,088 [SPARK] Batch 148 written to output/processed_data.csv (5 rows)
+2026-04-23 23:04:00,970 [SPARK] Received command c on object id p0
+2026-04-23 23:04:01,721 [SPARK] === Batch 149 ===
+2026-04-23 23:04:03,304 [SPARK] Batch 149 written to output/processed_data.csv (5 rows)
+2026-04-23 23:04:10,780 [SPARK] Received command c on object id p0
+2026-04-23 23:04:11,533 [SPARK] === Batch 150 ===
+2026-04-23 23:04:13,146 [SPARK] Batch 150 written to output/processed_data.csv (5 rows)
+2026-04-23 23:04:20,837 [SPARK] Received command c on object id p0
+2026-04-23 23:04:21,577 [SPARK] === Batch 151 ===
+2026-04-23 23:04:23,145 [SPARK] Batch 151 written to output/processed_data.csv (5 rows)
+2026-04-23 23:04:30,917 [SPARK] Received command c on object id p0
+2026-04-23 23:04:31,651 [SPARK] === Batch 152 ===
+2026-04-23 23:04:33,215 [SPARK] Batch 152 written to output/processed_data.csv (5 rows)
+2026-04-23 23:04:40,747 [SPARK] Received command c on object id p0
+2026-04-23 23:04:40,971 [SPARK] === Batch 153 ===
+2026-04-23 23:04:42,890 [SPARK] Batch 153 written to output/processed_data.csv (5 rows)
+2026-04-23 23:04:50,912 [SPARK] Received command c on object id p0
+2026-04-23 23:04:51,627 [SPARK] === Batch 154 ===
+2026-04-23 23:04:53,146 [SPARK] Batch 154 written to output/processed_data.csv (5 rows)
+2026-04-23 23:05:00,836 [SPARK] Received command c on object id p0
+2026-04-23 23:05:01,598 [SPARK] === Batch 155 ===
+2026-04-23 23:05:03,453 [SPARK] Batch 155 written to output/processed_data.csv (5 rows)
+2026-04-23 23:05:10,953 [SPARK] Received command c on object id p0
+2026-04-23 23:05:11,687 [SPARK] === Batch 156 ===
+2026-04-23 23:05:13,174 [SPARK] Batch 156 written to output/processed_data.csv (5 rows)
+2026-04-23 23:05:20,852 [SPARK] Received command c on object id p0
+2026-04-23 23:05:21,082 [SPARK] === Batch 157 ===
+2026-04-23 23:05:22,866 [SPARK] Batch 157 written to output/processed_data.csv (5 rows)
+2026-04-23 23:05:30,936 [SPARK] Received command c on object id p0
+2026-04-23 23:05:31,207 [SPARK] === Batch 158 ===
+2026-04-23 23:05:32,766 [SPARK] Batch 158 written to output/processed_data.csv (5 rows)
+2026-04-23 23:05:40,851 [SPARK] Received command c on object id p0
+2026-04-23 23:05:41,581 [SPARK] === Batch 159 ===
+2026-04-23 23:05:43,491 [SPARK] Batch 159 written to output/processed_data.csv (5 rows)
+2026-04-23 23:05:50,878 [SPARK] Received command c on object id p0
+2026-04-23 23:05:51,622 [SPARK] === Batch 160 ===
+2026-04-23 23:05:53,144 [SPARK] Batch 160 written to output/processed_data.csv (5 rows)
+2026-04-23 23:06:01,033 [SPARK] Received command c on object id p0
+2026-04-23 23:06:01,770 [SPARK] === Batch 161 ===
+2026-04-23 23:06:03,559 [SPARK] Batch 161 written to output/processed_data.csv (5 rows)
+2026-04-23 23:06:10,825 [SPARK] Received command c on object id p0
+2026-04-23 23:06:11,580 [SPARK] === Batch 162 ===
+2026-04-23 23:06:13,071 [SPARK] Batch 162 written to output/processed_data.csv (5 rows)
+2026-04-23 23:06:21,109 [SPARK] Received command c on object id p0
+2026-04-23 23:06:21,441 [SPARK] === Batch 163 ===
+2026-04-23 23:06:23,215 [SPARK] Batch 163 written to output/processed_data.csv (5 rows)
+2026-04-23 23:06:30,813 [SPARK] Received command c on object id p0
+2026-04-23 23:06:31,557 [SPARK] === Batch 164 ===
+2026-04-23 23:06:33,099 [SPARK] Batch 164 written to output/processed_data.csv (5 rows)
+2026-04-23 23:06:41,051 [SPARK] Received command c on object id p0
+2026-04-23 23:06:41,772 [SPARK] === Batch 165 ===
+2026-04-23 23:06:43,309 [SPARK] Batch 165 written to output/processed_data.csv (5 rows)
+2026-04-23 23:06:50,795 [SPARK] Received command c on object id p0
+2026-04-23 23:06:51,013 [SPARK] === Batch 166 ===
+2026-04-23 23:06:52,844 [SPARK] Batch 166 written to output/processed_data.csv (5 rows)
+2026-04-23 23:07:01,109 [SPARK] Received command c on object id p0
+2026-04-23 23:07:01,836 [SPARK] === Batch 167 ===
+2026-04-23 23:07:03,369 [SPARK] Batch 167 written to output/processed_data.csv (5 rows)
+2026-04-23 23:07:10,833 [SPARK] Received command c on object id p0
+2026-04-23 23:07:11,080 [SPARK] === Batch 168 ===
+2026-04-23 23:07:13,210 [SPARK] Batch 168 written to output/processed_data.csv (5 rows)
+2026-04-23 23:07:20,946 [SPARK] Received command c on object id p0
+2026-04-23 23:07:21,689 [SPARK] === Batch 169 ===
+2026-04-23 23:07:23,534 [SPARK] Batch 169 written to output/processed_data.csv (5 rows)
+2026-04-23 23:07:31,051 [SPARK] Received command c on object id p0
+2026-04-23 23:07:31,929 [SPARK] === Batch 170 ===
+2026-04-23 23:07:33,676 [SPARK] Batch 170 written to output/processed_data.csv (5 rows)
+2026-04-23 23:07:40,921 [SPARK] Received command c on object id p0
+2026-04-23 23:07:41,284 [SPARK] === Batch 171 ===
+2026-04-23 23:07:43,329 [SPARK] Batch 171 written to output/processed_data.csv (5 rows)
+2026-04-23 23:07:50,648 [SPARK] Received command c on object id p0
+2026-04-23 23:07:51,397 [SPARK] === Batch 172 ===
+2026-04-23 23:07:53,253 [SPARK] Batch 172 written to output/processed_data.csv (5 rows)
+2026-04-23 23:08:00,897 [SPARK] Received command c on object id p0
+2026-04-23 23:08:01,410 [SPARK] === Batch 173 ===
+2026-04-23 23:08:03,080 [SPARK] Batch 173 written to output/processed_data.csv (5 rows)
+2026-04-23 23:08:10,703 [SPARK] Received command c on object id p0
+2026-04-23 23:08:10,945 [SPARK] === Batch 174 ===
+2026-04-23 23:08:12,776 [SPARK] Batch 174 written to output/processed_data.csv (5 rows)
+2026-04-23 23:08:21,726 [SPARK] Received command c on object id p0
+2026-04-23 23:08:22,458 [SPARK] === Batch 175 ===
+2026-04-23 23:08:24,598 [SPARK] Batch 175 written to output/processed_data.csv (5 rows)
+2026-04-23 23:08:31,154 [SPARK] Received command c on object id p0
+2026-04-23 23:08:31,403 [SPARK] === Batch 176 ===
+2026-04-23 23:08:33,078 [SPARK] Batch 176 written to output/processed_data.csv (5 rows)
+2026-04-23 23:08:40,782 [SPARK] Received command c on object id p0
+2026-04-23 23:08:41,522 [SPARK] === Batch 177 ===
+2026-04-23 23:08:43,352 [SPARK] Batch 177 written to output/processed_data.csv (5 rows)
+2026-04-23 23:08:47,415 [SPARK] Error while receiving.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-04-23 23:08:47,417 [SPARK] Error while python server was waiting fora message
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 566, in wait_for_commands
+    command = smart_decode(self.stream.readline())[:-1]
+                           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-04-23 23:08:47,421 [SPARK] Closing down clientserver connection
+2026-04-23 23:08:47,420 [SPARK] Closing down clientserver connection
+2026-04-23 23:08:47,423 [SPARK] Exception while sending command.
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\Shashank\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 539, in send_command
+    raise Py4JNetworkError(
+        "Error while sending or receiving", e, proto.ERROR_ON_RECEIVE)
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+2026-04-23 23:08:47,428 [SPARK] Closing down clientserver connection
+2026-04-23 23:08:47,452 [SPARK] Closing down clientserver connection

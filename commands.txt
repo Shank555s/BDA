@@ -1,0 +1,6 @@
+echo $env:JAVA_HOME
+where java
+$env:JAVA_HOME="C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot"
+.\start_kafka.bat
+.\start_project.bat
+python scripts/spark_streaming.py

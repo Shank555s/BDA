@@ -1,0 +1,5 @@
+kafka-python-ng>=2.2.3
+pyspark==3.5.0
+streamlit>=1.35.0
+plotly>=5.22.0
+pandas>=2.2.3
